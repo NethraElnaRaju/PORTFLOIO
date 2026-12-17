@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nethra Elna Raju | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Nethra Elna Raju, a first-year BCA student at Jain University Kochi.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Nethra<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Switch light or dark mode">&#9788;</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <!-- Floating code symbols (decoration only) -->
+      <div class="floaters" aria-hidden="true">
+        <span style="left:8%;top:22%">&lt;/&gt;</span><span style="left:80%;top:18%">{ }</span>
+        <span style="left:15%;top:72%">print()</span><span style="left:70%;top:70%">#include</span>
+        <span style="left:45%;top:12%">01</span><span style="left:90%;top:50%">=&gt;</span>
+      </div>
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Nethra Elna Raju</h1>
+        <p class="typing">I am a <span id="typedText"></span><span class="cursor">|</span></p>
+        <p class="designation">BCA 1st-Year Student &middot; Jain University Kochi</p>
+        <p class="intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+        <div class="btn-row">
+          <a href="resume.pdf" download class="btn btn-primary" id="resumeBtn">Download Resume</a>
+          <a href="#projects" class="btn btn-outline">View My Projects</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/NethraElnaRaju" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-linkedin-id" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <!-- Replace this with <img src="images/profile.jpg" alt="Nethra Elna Raju"> -->
+      <div class="photo reveal" role="img" aria-label="Profile photo placeholder">NR</div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <article class="card reveal"><h3>Education</h3><p>I am in the first year of my Bachelor of Computer Applications at Jain University Kochi.</p></article>
+        <article class="card reveal"><h3>Why BCA?</h3><p>I am a passionate BCA student with an interest in technology, programming, and web development. I enjoy learning new skills, exploring creative ideas, and building projects that turn concepts into practical solutions.</p></article>
+        <article class="card reveal"><h3>Interest in Computer Science</h3><p>I enjoy understanding how software works and turning ideas into working programs.</p></article>
+        <article class="card reveal"><h3>Programming Interests</h3><p>Web development, Python and problem-solving.</p></article>
+        <article class="card reveal"><h3>Learning Goals</h3><p>Build a strong base in programming and data structures, complete small projects every semester, and learn Git.</p></article>
+        <article class="card reveal"><h3>Career Aspirations</h3><p>I want to grow into a software or web developer. I am still exploring areas and keeping an open mind.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS (cards are built by script.js) ===== -->
+    <section class="section alt" id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-note">Skills I am learning. Bars show my current comfort level, not mastery.</p>
+      <button class="btn btn-outline small" id="editSkillsBtn">Edit skills</button>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section class="section achievements" id="achievements">
+      <h2 class="section-title">Achievements</h2>
+      <p class="section-note">Every card below is a <strong>sample placeholder</strong>. Replace each one with a real achievement, or delete it.</p>
+      <div class="filters" id="achFilters" role="group" aria-label="Filter achievements"></div>
+      <div class="ach-grid" id="achGrid"></div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section alt" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-note">Project ideas for a first-year student. Tap a card to see more.</p>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section" id="certifications">
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-note">Placeholders only. Add your real certificates.</p>
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+
+    <!-- ===== ACTIVITIES (timeline built by script.js) ===== -->
+    <section class="section alt" id="activities">
+      <h2 class="section-title">Workshops and Activities</h2>
+      <div class="timeline" id="activityTimeline"></div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="tl-item reveal"><h3>Bachelor of Computer Applications (BCA)</h3><p>First Year &middot; Jain University Kochi</p><small>Expected graduation: add year</small></div>
+        <div class="tl-item reveal"><h3>Higher Secondary / Previous Qualification</h3><p>Add school name, board and year</p></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section alt" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="card reveal">
+          <h3>Let's connect</h3>
+          <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p>GitHub: <a href="https://github.com/NethraElnaRaju" target="_blank" rel="noopener">github.com/NethraElnaRaju</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/your-linkedin-id" target="_blank" rel="noopener">your LinkedIn profile</a></p>
+          <p>Location: Kochi, Kerala</p>
+        </div>
+        <form class="card reveal" id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input id="name" type="text"><small class="error" id="nameErr"></small>
+          <label for="email">Email</label>
+          <input id="email" type="email"><small class="error" id="emailErr"></small>
+          <label for="subject">Subject</label>
+          <input id="subject" type="text"><small class="error" id="subjectErr"></small>
+          <label for="message">Message</label>
+          <textarea id="message" rows="4"></textarea><small class="error" id="messageErr"></small>
+          <button type="submit" class="btn btn-primary">Check my message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>&copy; <span id="year"></span> Nethra Elna Raju. Built with HTML, CSS and JavaScript.</p></footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+  <!-- Certificate / proof preview popup -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close preview">&times;</button>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-preview">Certificate image goes here</div>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
